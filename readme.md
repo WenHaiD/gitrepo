@@ -1,1 +1,3 @@
-Hello，git！
+Hello，git
+
+Git is a distributed version control system.
